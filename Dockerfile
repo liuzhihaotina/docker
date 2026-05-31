@@ -13,6 +13,7 @@ RUN sed -i 's|http://archive.ubuntu.com|https://mirrors.aliyun.com|g' \
 
 # ── 基础工具 ─────────────────────────────────────────────────────────────
 RUN apt-get update && apt-get install -y --no-install-recommends \
+    apt-utils \
     curl \
     gnupg2 \
     lsb-release \
