@@ -8,7 +8,7 @@
 
 # =======================================================================
 # 打包镜像（已生成 docker-cfg_latest.tar 时可直接跳过）
-# docker save -o docker-cfg_latest.tar docker-cfg:latest
+# docker save -o tmp/docker-cfg_latest.tar docker-cfg:latest
 
 # 将 tar 包传到另一台机器（示例）
 # scp docker-cfg_latest.tar user@remote-host:/path/to/
